@@ -4,7 +4,7 @@ import gsap from "gsap";
 import Button from "../Button/Button";
 import Profiles from "../Profiles/Profiles";
 import styles from "./Hero.module.scss";
-import { MENULINKS, TYPED_STRINGS } from "../../constants";
+import { EMAIL, MENULINKS, TYPED_STRINGS } from "../../constants";
 
 const options = {
   strings: TYPED_STRINGS,
@@ -96,7 +96,7 @@ const Hero = () => {
           <Profiles />
         </div>
         <div className="staggered-reveal pt-4">
-          <Button href={`#${MENULINKS[4].ref}`} classes="link" type="primary">
+          <Button href={`mailto:${EMAIL}`} classes="link" type="primary">
             Let&apos;s Talk
           </Button>
         </div>

@@ -48,10 +48,12 @@ export const TYPED_STRINGS = [
   "I create modern and scalable apps",
 ];
 
+export const EMAIL = "007prakharraj@gmail.com";
+
 export const SOCIAL_LINKS = [
   {
     name: "mail",
-    url: "mailto:007prakharraj@gmail.com",
+    url: `mailto:${EMAIL}`,
   },
   {
     name: "linkedin",
@@ -136,31 +138,19 @@ export const WORK_CONTENTS = {
       title: "Open Source & Personal Projects",
       description:
         "I'm a passionate developer who loves building full-stack web applications. From student platforms to environmental tools, I focus on creating impactful solutions with modern technologies like TypeScript, React, and Next.js.",
-      content: (
-        <div className="h-full w-full flex items-center justify-center text-white px-4">
-          Building cool stuff on the internet 🚀
-        </div>
-      ),
+      content: "Building cool stuff on the internet 🚀",
     },
     {
       title: "CampusChoice",
       description:
         "CampusChoice helps students make informed decisions about their campus and academic choices. Built with TypeScript and Next.js, it features a modern UI and data-driven insights.",
-      content: (
-        <div className="h-full w-full flex items-center justify-center text-white px-4">
-          Full-Stack Developer
-        </div>
-      ),
+      content: "Full-Stack Developer",
     },
     {
       title: "CarbonView",
       description:
         "CarbonView is a carbon emission tracking and visualization platform. It enables users to monitor, analyze, and reduce their carbon footprint through intuitive dashboards and real-time data.",
-      content: (
-        <div className="h-full w-full flex items-center justify-center text-white px-4">
-          Full-Stack Developer
-        </div>
-      ),
+      content: "Full-Stack Developer",
     },
   ],
 };

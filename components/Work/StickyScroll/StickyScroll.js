@@ -102,7 +102,13 @@ const StickyScroll = ({ contentItems }) => {
           }}
           className="hidden lg:block h-60 w-80 rounded-xl bg-white sticky top-10 overflow-hidden"
         >
-          {contentItems[activeCard].content ?? null}
+          {typeof contentItems[activeCard]?.content === "string" ? (
+            <div className="h-full w-full flex items-center justify-center text-white text-center font-medium px-4">
+              {contentItems[activeCard].content}
+            </div>
+          ) : (
+            contentItems[activeCard]?.content ?? null
+          )}
         </motion.div>
       </motion.div>
     </div>

@@ -47,20 +47,26 @@ const Cursor = ({ isDesktop }) => {
         });
       };
 
-      document.addEventListener("mousemove", moveCircle);
+      const handleMouseOver = (e) => {
+        if (e.target && e.target.closest && e.target.closest(".link, a, button, input, textarea")) {
+          hover();
+        }
+      };
 
-      document.querySelectorAll(".link").forEach((el) => {
-        el.addEventListener("mouseenter", hover);
-        el.addEventListener("mouseleave", unHover);
-      });
+      const handleMouseOut = (e) => {
+        if (e.target && e.target.closest && e.target.closest(".link, a, button, input, textarea")) {
+          unHover();
+        }
+      };
+
+      document.addEventListener("mousemove", moveCircle);
+      document.addEventListener("mouseover", handleMouseOver);
+      document.addEventListener("mouseout", handleMouseOut);
 
       return () => {
         document.removeEventListener("mousemove", moveCircle);
-
-        document.querySelectorAll(".link").forEach((el) => {
-          el.removeEventListener("mouseenter", hover);
-          el.removeEventListener("mouseleave", unHover);
-        });
+        document.removeEventListener("mouseover", handleMouseOver);
+        document.removeEventListener("mouseout", handleMouseOut);
       };
     }
   }, [cursor, follower, isDesktop]);

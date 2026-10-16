@@ -6,7 +6,8 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
 import mail from "./mailer";
 import styles from "./Contact.module.scss";
-import { MENULINKS } from "../../constants";
+import Profiles from "../Profiles/Profiles";
+import { EMAIL, MENULINKS } from "../../constants";
 
 const filter = new Filter();
 filter.removeWords("hell", "god", "shit");
@@ -40,8 +41,18 @@ const Contact = () => {
   const [formData, setFormData] = useState(initialState);
   const [mailerResponse, setMailerResponse] = useState("not initiated");
   const [isSending, setIsSending] = useState(false);
+  const [copied, setCopied] = useState(false);
   const buttonElementRef = useRef(null);
   const sectionRef = useRef(null);
+
+  const handleCopyEmail = () => {
+    if (typeof navigator !== "undefined" && navigator.clipboard) {
+      navigator.clipboard.writeText(EMAIL);
+      setCopied(true);
+      toast.success("Email copied to clipboard!", { id: "copied" });
+      setTimeout(() => setCopied(false), 2500);
+    }
+  };
 
   const handleChange = ({ target }) => {
     const { id, value } = target;
@@ -270,6 +281,61 @@ const Contact = () => {
           <h2 className="text-[1.65rem] font-medium md:max-w-lg w-full mt-2 staggered-reveal">
             Get In Touch.{" "}
           </h2>
+          <p className="text-gray-light-3 text-lg mt-2 max-w-xl staggered-reveal leading-relaxed">
+            Have a project in mind, an opportunity, or just want to connect? Reach out directly via email or send a message below.
+          </p>
+
+          <div className="mt-5 flex flex-wrap items-center gap-3 staggered-reveal">
+            <a
+              href={`mailto:${EMAIL}`}
+              className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-xl bg-purple/15 border border-purple/40 text-white font-mono text-base hover:bg-purple/25 hover:border-purple transition-all duration-300 link group shadow-lg shadow-purple/10"
+              title={`Send an email to ${EMAIL}`}
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                className="text-purple group-hover:scale-110 transition-transform"
+              >
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              <span>{EMAIL}</span>
+            </a>
+
+            <button
+              type="button"
+              onClick={handleCopyEmail}
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-gray-dark-1 bg-white/[0.03] text-gray-light-2 hover:text-white hover:border-purple/50 transition-all duration-200 font-mono text-sm link"
+              title="Copy email to clipboard"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+              </svg>
+              <span>{copied ? "Copied!" : "Copy Email"}</span>
+            </button>
+          </div>
+
+          <div className="staggered-reveal mt-2">
+            <Profiles />
+          </div>
         </div>
 
         <form className="pt-10 sm:mx-auto sm:w-[30rem] md:w-[35rem] staggered-reveal">
