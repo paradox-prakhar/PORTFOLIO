@@ -3,7 +3,7 @@ export const METADATA = {
   title: "Portfolio | Prakhar Raj",
   description:
     "Prakhar Raj is a full-stack and mobile developer building production-grade web, mobile, AI and Web3 products with TypeScript, React, Next.js, Flutter and Python.",
-  siteUrl: "https://github.com/paradox-prakhar",
+  siteUrl: "https://prakharraj.me",
   twitterHandle: "@CHOTURAj007",
   keywords: [
     "Prakhar Raj",
