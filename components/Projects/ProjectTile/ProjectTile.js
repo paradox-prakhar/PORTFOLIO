@@ -56,7 +56,6 @@ const ProjectTile = ({ project, classes, isDesktop }) => {
         <Image
           src={image}
           alt={name}
-          placeholder="blur"
           fill
           className={styles.projectImage}
         />

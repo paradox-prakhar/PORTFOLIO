@@ -1,15 +1,10 @@
-import airbnb from "../../public/projects/airbnb.webp";
-import buywow from "../../public/projects/buywow.webp";
-import dukaan from "../../public/projects/dukaan.webp";
-import nextboss from "../../public/projects/nextboss.webp";
-import reactNativeDirectory from "../../public/projects/react-native-directory.webp";
-import readyAi from "../../public/projects/ready-ai.webp";
-
+// Real screenshots of each project, captured from the running apps
+// (vitalEdge uses the dashboard screenshot shipped in its repo).
 export const PROJECT_IMAGES = {
-  orivelle: buywow,
-  "srm-campus": dukaan,
-  aegis: nextboss,
-  vitaledge: reactNativeDirectory,
-  campuschoice: airbnb,
-  trustcode: readyAi,
+  orivelle: "/projects/orivelle.svg",
+  "srm-campus": "/projects/srm-campus.svg",
+  aegis: "/projects/aegis.svg",
+  vitaledge: "/projects/vitaledge.svg",
+  campuschoice: "/projects/campuschoice.svg",
+  trustcode: "/projects/trustcode.svg",
 };
