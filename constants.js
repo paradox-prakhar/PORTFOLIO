@@ -1,20 +1,26 @@
 export const METADATA = {
-  author: "Prakhar",
-  title: "Portfolio | Prakhar",
+  author: "Prakhar Raj",
+  title: "Portfolio | Prakhar Raj",
   description:
-    "Prakhar is a passionate Full-Stack Developer, dedicated to building modern web applications and solving real-world problems with code.",
+    "Prakhar Raj is a full-stack and mobile developer building production-grade web, mobile, AI and Web3 products with TypeScript, React, Next.js, Flutter and Python.",
   siteUrl: "https://github.com/paradox-prakhar",
-  twitterHandle: "",
+  twitterHandle: "@CHOTURAj007",
   keywords: [
-    "Prakhar",
+    "Prakhar Raj",
+    "paradox-prakhar",
     "Full-Stack Developer",
-    "Web Developer",
+    "Mobile Developer",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "Flutter",
+    "React Native",
+    "Python",
+    "Web3",
     "Software Engineer",
     "Portfolio",
-    "Devfolio",
-    "Folio",
   ].join(", "),
-  image: "",
+  image: "/preview.png",
   language: "English",
   themeColor: "#000000",
 };
@@ -43,9 +49,10 @@ export const MENULINKS = [
 ];
 
 export const TYPED_STRINGS = [
-  "A passionate Full-Stack Developer",
-  "I build things for the web",
-  "I create modern and scalable apps",
+  "A Full-Stack & Mobile Developer",
+  "I build production-grade web apps",
+  "I ship Flutter & React Native apps",
+  "I explore AI, security & Web3",
 ];
 
 export const EMAIL = "007prakharraj@gmail.com";
@@ -92,12 +99,51 @@ export const SKILLS = {
     "nextjs",
     "tailwindcss",
     "styledcomponents",
+    "expo",
+    "redux",
+    "react-query",
   ],
-  databases: ["mysql", "mongodb"],
+  databases: ["mysql", "mongodb", "firebase"],
   other: ["git", "cursor", "sanity"],
 };
 
 export const PROJECTS = [
+  {
+    name: "ORIVELLE",
+    imageKey: "orivelle",
+    description:
+      "Production e-commerce with secure Razorpay checkout, auth & order lifecycle 🛍️",
+    gradient: ["#7C3AED", "#DB2777"],
+    url: "https://github.com/paradox-prakhar/ORIVELLE",
+    tech: ["typescript", "react", "tailwindcss", "nodejs"],
+  },
+  {
+    name: "SRM Campus Navigator",
+    imageKey: "srm-campus",
+    description:
+      "Flutter smart-campus app: GPS, Dijkstra routing & indoor navigation 🧭",
+    gradient: ["#0284C7", "#2563EB"],
+    url: "https://github.com/paradox-prakhar/SRM-CAMPUS",
+    tech: ["firebase", "javascript", "react"],
+  },
+  {
+    name: "Aegis Protocol",
+    imageKey: "aegis",
+    description:
+      "Wallet-security & onchain evidence registry on Arc Testnet 🛡️",
+    gradient: ["#0F766E", "#059669"],
+    url: "https://github.com/paradox-prakhar/AEGIS-PROTOCOL",
+    tech: ["javascript", "react", "metamask", "tailwindcss"],
+  },
+  {
+    name: "VitalEdge",
+    imageKey: "vitaledge",
+    description:
+      "React Native AI health monitor with live vitals & ECG visualisation ❤️",
+    gradient: ["#DC2626", "#EA580C"],
+    url: "https://github.com/paradox-prakhar/vitalEdge",
+    tech: ["typescript", "react", "expo", "tailwindcss"],
+  },
   {
     name: "CampusChoice",
     imageKey: "campuschoice",
@@ -107,50 +153,41 @@ export const PROJECTS = [
     tech: ["typescript", "react", "nextjs", "tailwindcss"],
   },
   {
-    name: "CarbonView",
-    imageKey: "carbonview",
-    description: "Track and visualize carbon emissions 🌿",
-    gradient: ["#10B981", "#059669"],
-    url: "https://github.com/paradox-prakhar/carbonview",
-    tech: ["typescript", "react", "nextjs", "tailwindcss"],
-  },
-  {
-    name: "SRM System",
-    imageKey: "srm-system",
-    description: "Student resource management made easy 📚",
-    gradient: ["#3B82F6", "#1D4ED8"],
-    url: "https://github.com/paradox-prakhar/srm-system",
-    tech: ["javascript", "react", "nodejs"],
-  },
-  {
-    name: "Tic-Tac-Toe",
-    imageKey: "tic-tac-toe",
-    description: "Classic game with a modern twist 🎮",
-    gradient: ["#F59E0B", "#D97706"],
-    url: "https://github.com/paradox-prakhar/Tic-tac-toe",
-    tech: ["javascript", "react"],
+    name: "TrustCode",
+    imageKey: "trustcode",
+    description:
+      "Proof-backed multi-agent AI security auditor with a Web3 trust ledger 🔐",
+    gradient: ["#334155", "#7C3AED"],
+    url: "https://github.com/paradox-prakhar/TrustCode",
+    tech: ["react", "javascript", "metamask", "nodejs"],
   },
 ];
 
 export const WORK_CONTENTS = {
   PROJECTS: [
     {
-      title: "Open Source & Personal Projects",
+      title: "Full-Stack, Mobile, AI & Web3",
       description:
-        "I'm a passionate developer who loves building full-stack web applications. From student platforms to environmental tools, I focus on creating impactful solutions with modern technologies like TypeScript, React, and Next.js.",
+        "I build end-to-end products across the stack: production e-commerce and fintech platforms, Flutter and React Native mobile apps, AI-assisted security tooling, and onchain wallet-security systems — with TypeScript, React, Next.js, Node.js, Flutter and Python.",
       content: "Building cool stuff on the internet 🚀",
     },
     {
-      title: "CampusChoice",
+      title: "ORIVELLE",
       description:
-        "CampusChoice helps students make informed decisions about their campus and academic choices. Built with TypeScript and Next.js, it features a modern UI and data-driven insights.",
+        "A production-grade clothing storefront with a React 19 + TypeScript frontend and a hardened Node.js/Express backend: Argon2id auth, server-authoritative pricing in integer paise, idempotent checkout sessions and cryptographic Razorpay payment verification.",
       content: "Full-Stack Developer",
     },
     {
-      title: "CarbonView",
+      title: "SRM AP Smart Campus Navigator",
       description:
-        "CarbonView is a carbon emission tracking and visualization platform. It enables users to monitor, analyze, and reduce their carbon footprint through intuitive dashboards and real-time data.",
-      content: "Full-Stack Developer",
+        "An Android-first Flutter app for SRM University AP with real-time GPS tracking, Dijkstra walking routes, indoor multi-floor navigation with QR checkpoints, geofencing and private friend location sharing.",
+      content: "Mobile Developer",
+    },
+    {
+      title: "Aegis Protocol & TrustCode",
+      description:
+        "Security-focused builds: a wallet-screening and onchain evidence registry on Arc Testnet, and a multi-agent AI code auditor that rejects any finding it cannot prove from the source on disk.",
+      content: "AI & Web3 Developer",
     },
   ],
 };

@@ -1,4 +1,4 @@
-# Portfolio | Prakhar
+# Portfolio | Prakhar Raj
 
 <a href="https://github.com/paradox-prakhar">
   <img alt="Prakhar's Portfolio" src="./public/preview.png" />
@@ -13,9 +13,9 @@
 
 ## 👨‍💻 About Me
 
-Hi, my name is **Prakhar** 👋
+Hi, my name is **Prakhar Raj** 👋
 
-I'm a **passionate Full-Stack Developer** dedicated to building modern web applications and solving real-world problems with code. I have a strong foundation in building scalable, user-centric solutions using cutting-edge technologies.
+I'm a **Full-Stack & Mobile Developer** building production-grade web, mobile, AI and Web3 products — from secure e-commerce and fintech platforms to Flutter campus apps, React Native health monitoring, AI security auditing and onchain wallet security.
 
 ### ✨ [GitHub Profile](https://github.com/paradox-prakhar)
 
@@ -32,47 +32,57 @@ I specialize in developing **full-stack web applications** with a focus on:
 ## 💻 Technical Skills
 
 ### Languages & Tools
-`HTML` • `CSS` • `JavaScript` • `TypeScript` • `Sass` • `Node.js` • `Webpack` • `Vite` • `Firebase` • `Figma` • `TanStack`
+`HTML` • `CSS` • `JavaScript` • `TypeScript` • `Python` • `Dart` • `C++` • `Sass` • `Node.js` • `Express` • `Webpack` • `Vite` • `Firebase` • `Figma` • `TanStack`
 
 ### Libraries & Frameworks
-`React` • `Next.js` • `TailwindCSS` • `Styled Components` • `GSAP` • `Framer Motion` • `Lottie Web`
+`React` • `Next.js` • `React Native` • `Expo` • `Flutter` • `TailwindCSS` • `Styled Components` • `GSAP` • `Framer Motion` • `Lottie Web`
 
 ### Databases
-`MongoDB` • `MySQL` • `Firebase`
+`MongoDB` • `MySQL` • `PostgreSQL` • `Prisma` • `Firebase` / Firestore
 
 ### Additional Tools
 `Git` • `Cursor` • `Sanity CMS` • `EmailJS` • `Bad Words Filter` • `Howler.js` • `Typed.js`
 
 ## 🚀 Featured Projects
 
+### ORIVELLE
+**Production e-commerce storefront** 🛍️
+- React 19 + TypeScript frontend, hardened Node.js/Express backend
+- Argon2id auth, server-authoritative pricing, idempotent checkout
+- Cryptographic Razorpay payment verification, Prisma/PostgreSQL
+- [GitHub Repository](https://github.com/paradox-prakhar/ORIVELLE)
+
+### SRM AP Smart Campus Navigator
+**Android-first Flutter campus app** 🧭
+- Real-time GPS, Dijkstra walking routes, geofencing
+- Indoor multi-floor navigation with QR checkpoints
+- Private friend location sharing, Firebase backend
+- [GitHub Repository](https://github.com/paradox-prakhar/SRM-CAMPUS)
+
+### Aegis Protocol
+**Wallet security & onchain evidence registry** 🛡️
+- Address screening, wallet-signed allegations, dispute adjudication
+- Solidity registry on Arc Testnet, MetaMask integration
+- [GitHub Repository](https://github.com/paradox-prakhar/AEGIS-PROTOCOL)
+
+### VitalEdge
+**React Native AI health monitor** ❤️
+- Live heart rate, SpO2 and blood-pressure tracking, 60 FPS ECG
+- Expo, NativeWind, Zustand, React Native Skia
+- [GitHub Repository](https://github.com/paradox-prakhar/vitalEdge)
+
 ### CampusChoice
 **Helping students make the right campus decisions** 🎓
-- Built with TypeScript, React, Next.js, and TailwindCSS
-- Data-driven platform for campus selection
-- Modern, responsive UI with smooth animations
+- TypeScript, React, Next.js and TailwindCSS
 - [GitHub Repository](https://github.com/paradox-prakhar/CampusChoice)
 
-### CarbonView
-**Track and visualize carbon emissions** 🌿
-- Environmental tracking application
-- Real-time data visualization and analytics
-- Built with TypeScript, React, Next.js, and TailwindCSS
-- [GitHub Repository](https://github.com/paradox-prakhar/carbonview)
+### TrustCode
+**Proof-backed multi-agent AI security auditor** 🔐
+- Python/FastAPI + React, deterministic verification of AI findings
+- MetaMask Web3 trust ledger on Ethereum Sepolia
+- [GitHub Repository](https://github.com/paradox-prakhar/TrustCode)
 
-### SRM System (Student Resource Management)
-**Student resource management made easy** 📚
-- Comprehensive resource management platform
-- JavaScript, React, and Node.js backend
-- Streamlined student experience
-- [GitHub Repository](https://github.com/paradox-prakhar/srm-system)
-
-### Tic-Tac-Toe Game
-**Classic game with a modern twist** 🎮
-- Interactive React-based game
-- Modern UI with smooth interactions
-- [GitHub Repository](https://github.com/paradox-prakhar/Tic-tac-toe)
-
-## �️ Experience Highlights
+## 🛠️ Experience Highlights
 
 ### Full-Stack Development
 - Proficient in end-to-end web application development
@@ -111,7 +121,7 @@ I believe in writing **clean, maintainable, and scalable code**. My development 
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/prakhar-raj007/)
 - 🐙 [GitHub](https://github.com/paradox-prakhar)
-- 🐦 [Twitter / X](https://x.com/CHOTURAj007)
+- 𝕏 [X (Twitter)](https://x.com/CHOTURAj007)
 - 📸 [Instagram](https://www.instagram.com/_paradox_prakhar/)
 - 📧 [Email](mailto:007prakharraj@gmail.com)
 
