@@ -37,6 +37,12 @@ The contact form opens the visitor's email app with a draft. Sending requires th
 - Production ISR and the GitHub fetch both use 3,600 seconds. The first visit after expiry can receive the previous version while regeneration runs. Later visits see the refreshed results. This is request-driven and has no webhook or background timer.
 - A failed or invalid response retains the last good list in a warm process. A cold process can always render the curated six. The preview route checks local screenshots, a public homepage preview via thum.io, GitHub OpenGraph, then a locally generated WebP cover. The public preview services receive public URLs only. The checked-in VitalEdge and CampusChoice screenshots come from their repositories.
 
+## Animated hero
+
+The framed portrait plays an eight-second silent 4:5 loop from `public/tech-orbit.mp4`. Phones up to 720 CSS pixels wide use `public/tech-orbit-mobile.mp4`. Both files are H.264 at 30 fps with the metadata at the beginning for fast playback.
+
+`public/tech-orbit.webp` supplies the first frame and remains visible if playback fails. Reduced motion and Save-Data keep the video unloaded until the visitor presses play. Automatic playback pauses outside the viewport and when the tab is hidden. The GitHub badge and playback controls are separate from the video.
+
 ## TENZ
 
 The launcher loads React Three Fiber, Drei, Three.js and the model on interaction. The chat panel uses a native modal dialog with Escape, focus return, a keyboard loop and optional speech controls. Reduced motion, Save-Data, low reported memory and unavailable WebGL use `public/tenz.webp`. The 3D canvas unmounts when hidden or closed.

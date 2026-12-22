@@ -44,7 +44,7 @@ export function initMotion() {
           "-=.24",
         )
         .from(
-          ".hero .sticker,.spark,.code,.handle",
+          ".hero .sticker,.handle",
           {
             scale: 0.3,
             opacity: 0,
