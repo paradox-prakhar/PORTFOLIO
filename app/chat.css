@@ -1,0 +1,243 @@
+.launcher {
+  position: fixed;
+  right: 25px;
+  bottom: 26px;
+  z-index: 45;
+}
+.launch {
+  position: relative;
+  border: var(--edge);
+  box-shadow: 5px 5px var(--ink);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.launch-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 13px;
+  font: 800 14px/1.2 var(--mono);
+  text-transform: uppercase;
+}
+.avatar {
+  display: block;
+  width: 74px;
+  height: 74px;
+  position: relative;
+  flex: none;
+  pointer-events: none;
+}
+.avatar img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.launch .avatar {
+  position: absolute;
+  bottom: 100%;
+  left: calc(50% - 36px);
+  height: 66px;
+  overflow: hidden;
+}
+.launch .avatar img {
+  height: 74px;
+}
+.dismiss {
+  position: absolute;
+  right: -10px;
+  top: -16px;
+  background: white;
+  border: 2px solid;
+  border-radius: 50%;
+  padding: 3px;
+}
+.compact .launch-label {
+  display: none;
+}
+.compact {
+  right: 15px;
+  bottom: 15px;
+}
+.compact .launch .avatar {
+  position: relative;
+  inset: auto;
+  width: 47px;
+  height: 47px;
+}
+.compact .avatar img {
+  height: 100%;
+}
+.panel {
+  position: fixed;
+  inset: auto 24px 24px auto;
+  margin: 0;
+  width: min(420px, calc(100% - 32px));
+  height: min(650px, calc(100dvh - 50px));
+  max-height: none;
+  max-width: none;
+  border: var(--edge);
+  box-shadow: var(--shadow);
+  background: var(--paper);
+  color: var(--ink);
+  overflow: hidden;
+  font-size: 16px;
+}
+.panel[open] {
+  display: flex;
+  flex-direction: column;
+}
+.panel::backdrop {
+  background: #0003;
+}
+.chat-head,
+.composer {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 11px;
+  border-bottom: var(--edge);
+}
+.chat-head h2 {
+  font-weight: 700;
+  font-size: 23px;
+  line-height: 1.2;
+  flex: 1;
+}
+.chat-head h2 span {
+  display: block;
+  font: 700 13px var(--mono);
+}
+.chat-head button,
+.composer button {
+  padding: 6px;
+  border: 2px solid;
+}
+.panel button:hover,
+.panel button[aria-pressed="true"] {
+  background: var(--pink);
+}
+.thread {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 16px;
+}
+.bubble,
+.suggest {
+  display: block;
+  border: var(--edge);
+  margin-bottom: 14px;
+  padding: 9px 12px;
+  width: fit-content;
+  max-width: 94%;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+.bubble:empty {
+  display: none;
+}
+.suggest {
+  background: white;
+  text-align: left;
+  font-weight: 700;
+  box-shadow: 3px 3px;
+}
+.visitor {
+  margin-left: auto;
+}
+.composer {
+  border-block: var(--edge) 0;
+  padding: 12px;
+}
+.composer input {
+  margin: 0;
+  min-width: 0;
+  padding: 7px;
+  font-size: 16px;
+}
+.composer button:disabled {
+  opacity: 0.55;
+}
+.typing i {
+  display: inline-block;
+  margin: 4px;
+  width: 9px;
+  height: 9px;
+  background: var(--ink);
+}
+.mini {
+  padding: 10px;
+  border: var(--edge);
+  margin-top: 12px;
+  background: var(--paper);
+}
+.mini .preview {
+  aspect-ratio: 1.9;
+  height: auto;
+}
+.mini img {
+  object-fit: contain;
+}
+.mini strong {
+  display: block;
+  margin: 9px 0;
+}
+.mini a {
+  border: 2px solid;
+  padding: 4px 8px;
+  font-weight: 700;
+}
+@media (max-width: 720px) {
+  .launcher {
+    right: 12px;
+    bottom: 14px;
+  }
+  .launcher.compact {
+    top: 9px;
+    left: calc(50% - 83px);
+    right: auto;
+    bottom: auto;
+  }
+  .launcher.compact .launch .avatar {
+    width: 34px;
+    height: 34px;
+  }
+  .launcher.compact .launch {
+    box-shadow: 3px 3px var(--ink);
+  }
+  .launch .avatar {
+    position: relative;
+    inset: auto;
+    width: 46px;
+    height: 46px;
+  }
+  .launch .avatar img {
+    height: 100%;
+  }
+  .launch-label {
+    display: none;
+  }
+  .panel {
+    inset: auto 17px 18px auto;
+    height: min(640px, calc(100dvh - 32px));
+  }
+  .chat-head {
+    padding: 8px;
+    gap: 5px;
+  }
+  .chat-head .avatar {
+    width: 52px;
+    height: 52px;
+  }
+  .chat-head h2 span {
+    font-size: 12px;
+  }
+}
+@media (scripting: none) {
+  .launcher {
+    display: none;
+  }
+}

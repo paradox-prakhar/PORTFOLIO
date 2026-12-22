@@ -1,0 +1,113 @@
+h1 {
+  letter-spacing: -0.049em;
+}
+.intro p {
+  text-wrap: balance;
+}
+/* Defer layout of distant sections until the first mobile scroll gesture. */
+@media (max-width: 960px) and (prefers-reduced-motion: no-preference) and (scripting: enabled) {
+  html:not(.scroll-ready) #skills,
+  html:not(.scroll-ready) #projects,
+  html:not(.scroll-ready) #github,
+  html:not(.scroll-ready) #contact {
+    content-visibility: auto;
+    contain-intrinsic-block-size: auto 900px;
+  }
+  html:not(.scroll-ready) #projects {
+    contain-intrinsic-block-size: auto 3700px;
+  }
+}
+.section {
+  padding-block: clamp(65px, 7vw, 115px);
+}
+.heading {
+  position: relative;
+  font-size: clamp(42px, 6.3vw, 94px);
+  line-height: 1;
+  letter-spacing: -0.062em;
+  margin-bottom: clamp(32px, 4.3vw, 65px);
+}
+.heading > span {
+  position: relative;
+  isolation: isolate;
+}
+.marker {
+  position: absolute;
+  inset: 56% -1% 5%;
+  z-index: -1;
+  transform: rotate(-1.5deg);
+  transform-origin: left;
+}
+.statement {
+  font-size: clamp(31px, 4.5vw, 70px);
+  line-height: 1.17;
+  letter-spacing: -0.05em;
+  font-weight: 700;
+  text-wrap: pretty;
+}
+.highlight {
+  background: linear-gradient(transparent 67%, var(--pink) 67%);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 40px;
+}
+.chips span:nth-child(2) {
+  transform: rotate(3deg);
+}
+.skills {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+.white {
+  background: white;
+}
+.skill {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 152px;
+  padding: 22px;
+  gap: 20px;
+  font-size: clamp(21px, 2vw, 32px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+.skill:nth-child(1),
+.skill:nth-child(6) {
+  grid-column: span 2;
+  flex-direction: row-reverse;
+  align-items: center;
+  font-size: clamp(26px, 3vw, 50px);
+}
+.skill:nth-child(1) svg,
+.skill:nth-child(6) svg {
+  width: 75px;
+  height: 75px;
+  transform: rotate(8deg);
+}
+@media (max-width: 850px) {
+  .skills {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+  .skill {
+    padding: 15px;
+    min-height: 130px;
+  }
+  .skill svg {
+    max-width: 48px;
+  }
+  .chips {
+    gap: 10px;
+  }
+  .chips span {
+    padding: 6px 9px;
+    font-size: 13px;
+  }
+}

@@ -1,0 +1,68 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: clamp(40px, 11vw, 170px);
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: -0.05em;
+}
+.loader b {
+  width: 5ch;
+  text-align: center;
+  font: 800 24px var(--mono);
+  color: var(--yellow);
+  margin-top: 20px;
+}
+.preview img {
+  background: transparent;
+}
+
+.mobile-menu {
+  display: none;
+}
+@media (max-width: 720px) {
+  .mobile-menu {
+    display: block;
+    order: 3;
+    position: relative;
+  }
+  .bar > .btn {
+    margin-left: auto;
+    margin-right: 14px;
+  }
+  .mobile-menu summary {
+    cursor: pointer;
+    border: var(--edge);
+    background: white;
+    box-shadow: 4px 4px;
+    padding: 5px;
+    list-style: none;
+  }
+  .mobile-menu summary::-webkit-details-marker {
+    display: none;
+  }
+  .mobile-menu[open] nav {
+    position: absolute;
+    display: grid;
+    right: 0;
+    top: calc(100% + 8px);
+    padding: 8px;
+    border: var(--edge);
+    background: var(--paper);
+    box-shadow: var(--shadow);
+  }
+}
+@media (scripting: none) {
+  .meter {
+    display: none;
+  }
+}
