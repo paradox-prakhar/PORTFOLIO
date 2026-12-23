@@ -1,3 +1,91 @@
+.chat-body:not([hidden]) {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1;
+}
+.voice-settings {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  overscroll-behavior: contain;
+}
+.voice-settings h3 {
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.voice-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 46px;
+  margin-bottom: 10px;
+  background: white;
+  border: var(--edge);
+  box-shadow: 3px 3px;
+}
+.voice-row button {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  justify-content: space-between;
+  padding: 6px 12px;
+  font-weight: 700;
+}
+.voice-row button + button {
+  border-left: var(--edge);
+  justify-content: center;
+  background: var(--cyan);
+}
+.voice-settings label {
+  display: block;
+  margin: 14px 0;
+  font: 700 14px var(--mono);
+}
+.voice-settings label span {
+  float: right;
+}
+.voice-settings select {
+  width: 100%;
+  display: block;
+  padding: 7px;
+  margin-top: 6px;
+  background: white;
+  font: 500 16px var(--space);
+  border: var(--edge);
+}
+.voice-settings input[type="range"] {
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+  accent-color: var(--ink);
+  height: 24px;
+}
+.voice-settings .btn {
+  min-height: 42px;
+  padding: 8px 16px;
+  font-size: 14px;
+  box-shadow: 4px 4px;
+}
+.chat-head button {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex: none;
+}
+.chat-head button[aria-expanded="true"] {
+  background: var(--cyan);
+}
+@media (max-width: 400px) {
+  .chat-head button {
+    width: 34px;
+    height: 34px;
+    padding: 4px;
+  }
+  .chat-head h2 span {
+    font-size: 11px;
+  }
+}
 .launcher {
   position: fixed;
   right: 25px;

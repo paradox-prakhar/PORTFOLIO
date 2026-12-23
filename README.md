@@ -59,6 +59,14 @@ The agent assembles its knowledge from the profile, featured work and listed rep
 
 Each request allows up to 10 messages of 500 characters. Responses from the provider are limited to 300 output tokens. The in-memory limit of 20 requests per IP per hour is per warm process. For a shared quota across instances, use a persistent limiter or configure a Vercel Firewall rule for `/api/chat` before opening a paid endpoint to heavy traffic.
 
+### Agent voice
+
+Open the sliders in the TENZ header to preview Transformer (pitch 0.55, speed 0.92), Friendly AI, Young Bot or Narrator. Select a preset by name, then adjust the system voice and sliders. Preferences stay in localStorage under `tenz.voice.v1`. The speaker button opts into spoken replies for this panel only. Previewing a preset leaves that choice unchanged.
+
+The browser engine needs no API key. Automatic selection ranks known English voice names because the browser provides no reliable depth measurement. Available voices and pitch control vary by device. Short sequential utterances reduce Chrome cutoffs.
+
+To provide a consistent cloud voice, implement the `SpeechEngine` interface in `components/chatbot/speech.ts` and assign it to `speechEngine`. Send the reply and preset to a same-origin Next.js POST handler. Validate input and rate-limit requests there, map presets to fixed ElevenLabs, OpenAI or Azure voice IDs, and keep provider credentials server-only. Play the returned audio with an HTMLAudioElement. Call `onSpeaking` on playing and pause/end, cancel the request and playback on abort, and release object URLs. Resolve when playback finishes. Disclose the transfer of reply text before enabling cloud speech. No cloud speech service is connected by default.
+
 ## Verification
 
 ```sh
